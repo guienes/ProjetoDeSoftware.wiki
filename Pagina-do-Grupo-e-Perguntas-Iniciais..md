@@ -14,7 +14,7 @@
 Tendo como visão se tornar referência e modelo de empresa que visa construir e fortalecer uma sociedade digna.
 
 * Qual é a cadeia de valor da empresa?
-* R:A empresa tem os seguintes valores: compromisso,sustentabilidade, ética, negócios, nas redes e na transparência.
+* R:A empresa tem os seguintes valores: compromisso,sustentabilidade, ética, negócios, nas redes, na transparência e na eficácia. Sendo a transparência e a eficácia os principais princípios e valores que regem a empresa.
 
 * Como a empresa esta dividida (organograma)? Quem são os agentes?​
 * R: 
