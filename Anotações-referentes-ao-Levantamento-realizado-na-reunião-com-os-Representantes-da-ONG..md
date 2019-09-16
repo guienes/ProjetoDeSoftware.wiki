@@ -2,6 +2,7 @@
 
 * Para registrar, é necessário:
   > * Emissão de identificação (QR code, nome, nascimento e nome da mãe) -> Inicialmente foi pensado em usar QR code, mas podem ser utilizadas outras formas.
+  > * Necessário um banco de dados com todos os registrados.
 
 * Independentemente das pessoas terem cadastro ou não, elas podem participar do café da manhã e do almoço.
   > * Não pode passar de 100 pessoas para tomar café da manhã (ordem de chegada)
