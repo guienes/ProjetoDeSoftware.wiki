@@ -1,3 +1,3 @@
 ### Casos de Uso
 
-![](https://i.imgur.com/jvIvLlY.png)
+![](https://i.imgur.com/7Q3kVAX.png)
