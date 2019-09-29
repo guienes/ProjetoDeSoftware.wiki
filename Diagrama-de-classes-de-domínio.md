@@ -1,3 +1,3 @@
 ### Diagrama:
 
-![](https://imgur.com/TX5iOLl)
+![](https://i.imgur.com/TX5iOLl.png)
