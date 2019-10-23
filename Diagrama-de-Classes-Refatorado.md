@@ -16,4 +16,4 @@
 - Oficina: classe representando as oficinas que são feitas
 - Oficineiro: Contém os dados do voluntário responsável pela oficina
 - Alimentação: Classe que representa os tipos dois tipos de refeições oferecidas pela ONG
-- Higiene: Classe englobando os dois tipos de serviços relacionados a higiene oferecidos (Banho e Tanque)
+- Higiene: Classe englobando os dois tipos de serviços relacionados a higiene oferecidos (Banho e Tanque) e suas características
