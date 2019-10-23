@@ -1,4 +1,4 @@
-![](https://i.imgur.com/JrNITMI.png)
+![](blob:https://imgur.com/eea2c28d-e9a1-4c0b-a7d5-f3e63ac4eb79)
 
 ### Dicionário de dados que descrevem resumidamente a identidade conceitual de cada classe:
 
