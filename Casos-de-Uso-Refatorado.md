@@ -1,0 +1,11 @@
+***
+
+
+
+
+
+
+
+
+### Especificação do cenário dos casos de uso do protótipo:
+![](https://i.imgur.com/0HpfbRN.png)
