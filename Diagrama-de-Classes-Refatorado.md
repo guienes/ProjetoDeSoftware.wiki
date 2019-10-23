@@ -1,5 +1,4 @@
-![](blob:https://imgur.com/eea2c28d-e9a1-4c0b-a7d5-f3e63ac4eb79)
-
+![](https://i.imgur.com/DIC86Rc.png)
 ### Dicionário de dados que descrevem resumidamente a identidade conceitual de cada classe:
 
 - Associado: Classe contendo o QRcode do convivente que seja associado a ONG
