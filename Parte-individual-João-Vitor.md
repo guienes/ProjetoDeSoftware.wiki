@@ -10,7 +10,7 @@ especificação:
 | Requisitos:  | Não se aplica  |
 | Atores: |  Voluntário da ONG  |
 | Prioridade:   | Alta  |
-| Pré-condições:  | - Informar seu nome <br /> - Data de nascimento <br /> - Nome da mãe |
+| Pré-condições:  | Estar na tela de registro |
 | Frequência de uso:   | Média  |
 | Campos:   | - Nome do convivente <br /> - Data de nascimento <br /> - Nome da mãe |
 | Condição de Entrada:   | Na tela inicial ser escolhida a opção “Registrar”   |
