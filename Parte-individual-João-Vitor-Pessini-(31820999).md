@@ -2,9 +2,9 @@ Caso de Uso selecionado : Registra convivente
 
 Diagrama de sequencia:
 ![](https://i.imgur.com/5FjuI6c.png)
-especificação:
+Especificação do caso de uso:
 
-| Número | Regra de Negócio |
+| Especificações | Regra de Negócio |
 | ------------- | ------------- |
 | Objetivo:| Realizar o cadastro do convivente que desejar se tornar associado.  |
 | Requisitos:  | Não se aplica  |
